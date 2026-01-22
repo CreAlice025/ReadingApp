@@ -1,0 +1,15 @@
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/bin/Debug/net8.0/readingApp
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/bin/Debug/net8.0/readingApp.deps.json
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/bin/Debug/net8.0/readingApp.runtimeconfig.json
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/bin/Debug/net8.0/readingApp.dll
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/bin/Debug/net8.0/readingApp.pdb
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.AssemblyInfoInputs.cache
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.AssemblyInfo.cs
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.csproj.CoreCompileInputs.cache
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.sourcelink.json
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.dll
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/refint/readingApp.dll
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.pdb
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/readingApp.genruntimeconfig.cache
+/home/alyas/Projects/exocsharp/ReadingApp/readingApp/obj/Debug/net8.0/ref/readingApp.dll
